@@ -1,4 +1,4 @@
-module fullcycle-auction_go
+module github.com/marianamachadomlo/goexpert-leilao
 
 go 1.20
 
